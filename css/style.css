@@ -1,0 +1,189 @@
+body {
+    margin: 0;
+    background-color: #ffeacc;
+}
+
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: rgb(80, 45, 0)
+}
+
+main {
+    min-height: 70vh;
+}
+
+/* ===== Heading font ===== */
+h1 {
+    font-family: "heading-narrow", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.site-footer {
+    padding: 2rem 0;
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    background-color: whitesmoke;
+}
+
+.card-body {
+    background-color: whitesmoke;
+}
+
+/* ===== Hero  ===== */
+.hero {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.hero-eyebrow {
+    font-family: "heading-compressed", sans-serif;
+    font-size: 50px;
+    font-weight: 300;
+    font-style: normal;
+    color: #595959;
+    margin-bottom: 0px;
+}
+
+.hero-title {
+    font-size: 140px;
+    margin-top: -20px;
+    font-weight: 700;
+    color: #1f1f1f;
+}
+
+.hero-intro {
+    max-width: 560px;
+    font-size: 20px;
+    color: #4d4d4d;
+    margin-bottom: 32px;
+}
+
+.hero-buttons .btn {
+    min-height: 48px;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.hero-buttons .btn-outline-dark {
+    border-width: 1.5px;
+}
+
+/* ===== Section spacing and titles (used by the sections below the hero) ===== */
+.featured,
+.about-intro,
+.contact-cta {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f1f1f;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: #666666;
+}
+
+/* Shared style for the section buttons (same as the hero buttons) */
+.section-btn {
+    min-height: 48px;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.btn-outline-dark.section-btn {
+    border-width: 1.5px;
+}
+
+/* "View All Projects ->" text link */
+.text-link {
+    font-weight: 600;
+    color: #333333;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+/* ===== Featured Projects ===== */
+.featured {
+    background-color: #fff5e6;
+}
+
+article .card .h-100 .project-card {
+border-radius: 20px;
+}
+
+/* ===== About + Skills ===== */
+.about-portrait {
+    display: block;     /* lets margin auto center it */
+    width: 100%;        /* fill the left column... */
+    max-width: 400px;   /* ...but no bigger than the wireframe (400 x 400) */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-text {
+    max-width: 760px;
+    color: #4d4d4d;
+}
+
+.skills-label {
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 12px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.skill-tags li {
+    padding: 8px 14px;
+    border: 1px solid #808080;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4d4d4d;
+    background-color: #ffffff;
+}
+
+/* ===== Contact CTA (dark band) ===== */
+.contact-cta {
+    background-color: #383838;
+}
+
+.contact-cta .section-title {
+    color: #ffffff;
+}
+
+.contact-text {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    color: #d9d9d9;
+}
+
+.featured .section-title,
+.about-intro .section-title {
+    font-family: "heading-condensed", sans-serif;
+    font-weight: 900;
+    font-size: 65px;
+    font-style: normal;
+}
